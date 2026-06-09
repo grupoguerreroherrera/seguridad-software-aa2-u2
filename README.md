@@ -46,7 +46,9 @@ conexión cifrada.
 │   ├── 07_pagina_get.png          # Captura de la app sobre HTTPS
 │   └── 08_pagina_confirmada.png
 ├── docs/
-│   └── informe.pdf                # Informe académico completo
+│   └── informe.pdf                # Informe académico completo (PDF)
+├── requirements.txt               # Dependencias del proyecto
+├── LICENSE                        # Licencia MIT
 ├── .gitignore
 └── README.md
 ```
@@ -76,7 +78,7 @@ openssl x509 -in reservas-lanieblabucaramanga.crt -text -noout
 
 ### 4. Levantar la aplicación web sobre HTTPS
 ```bash
-pip install flask
+pip install -r requirements.txt
 python3 src/app_reservas.py
 # Disponible en https://localhost:8443
 ```
@@ -114,6 +116,12 @@ diseño está pensado para distribuirse.
 ## 🛠️ Tecnologías
 
 `OpenSSL 3.0` · `Python 3.12` · `Flask` · `TLS 1.3` · `X.509`
+
+---
+
+## 📄 Licencia
+
+Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
 
 ---
 

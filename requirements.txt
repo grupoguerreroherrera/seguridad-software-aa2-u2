@@ -1,0 +1,4 @@
+# Dependencias del proyecto
+# Instalar con:  pip install -r requirements.txt
+
+Flask>=3.0

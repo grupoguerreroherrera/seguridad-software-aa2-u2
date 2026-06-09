@@ -1,0 +1,51 @@
+# ============================================================
+#  .gitignore — Grupo Empresarial Guerrero Herrera (GEGH)
+#  Taller de Certificados Digitales — Seguridad en Software
+# ============================================================
+
+# ----- CLAVE PRIVADA -----
+# NUNCA debe publicarse en un repositorio. Es el secreto que
+# respalda todo el certificado; publicarla comprometeria por
+# completo la seguridad del sistema.
+*.key
+*.pem
+private/
+secrets/
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# ----- Herramientas / cobertura / cache -----
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ----- Editores / IDE -----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ----- Sistema operativo -----
+.DS_Store
+Thumbs.db
+
+# ----- Logs -----
+*.log
+server_log.txt
